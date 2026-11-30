@@ -13,7 +13,7 @@ public class RepUsuario {
         criarTabela();
     }
 
-    /// Método para criar uma tabela no banco caso ela não exista.
+    /// Métod para criar uma tabela no banco caso ela não exista.
     /// @throws SQLException
     public void criarTabela() throws SQLException{
         String consulta = "" +
